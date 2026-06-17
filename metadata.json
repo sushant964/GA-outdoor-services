@@ -1,0 +1,6 @@
+{
+  "name": "GA Outdoor Services",
+  "description": "Premium outdoor improvement and landscape construction services website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
